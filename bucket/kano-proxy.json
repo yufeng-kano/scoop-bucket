@@ -1,12 +1,12 @@
 {
-  "version": "2.6.1",
+  "version": "2.7.0",
   "description": "Official kano-proxy CLI: expose local LLM servers as providers",
   "homepage": "https://github.com/yufeng-kano/kano-proxy",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.6.1/kano-proxy-2.6.1-x86_64-pc-windows-msvc.zip",
-      "hash": "fa95498a06c50b1f2f91a3b3f2a9ea106eb9aa08482d6b873e7b9ebdd0128c62"
+      "url": "https://github.com/yufeng-kano/kano-proxy/releases/download/cli-v2.7.0/kano-proxy-2.7.0-x86_64-pc-windows-msvc.zip",
+      "hash": "a3105f06f348f17e1850a85bf325f024f9d62aaacd4e22c651739e4c96d47c11"
     }
   },
   "bin": "kano-proxy.exe"
